@@ -2,6 +2,9 @@
 __pycache__/
 *.pyc
 data/*.jsonl
+# The evaluation set is published: watch-it-think pins its sha256 and states a
+# baseline measured against it, which nobody could check while it sat here only.
+!data/test.jsonl
 data/state.json
 data/state.benchmark.json
 data/memory.json

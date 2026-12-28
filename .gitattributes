@@ -3,3 +3,6 @@
 *.gguf binary
 *.pt binary
 *.npy binary
+# The evaluation set is pinned by sha256 in the watch-it-think docs, so its
+# bytes must survive a clone on any platform, line endings included.
+data/test.jsonl -text
